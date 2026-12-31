@@ -1,0 +1,7 @@
+# Tetapan. Bahagian "arena" diisi automatik oleh /escape buildmap.
+minutes: 15
+sync-window-seconds: 5
+lock-window-seconds: 10
+bridge-seconds: 30
+rank-s-seconds: 480
+rank-a-seconds: 720

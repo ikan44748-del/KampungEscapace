@@ -1,0 +1,13 @@
+name: KampungEscape
+version: 1.0.0
+main: my.kampung.escape.KampungEscape
+api-version: '1.20'
+description: Misteri Rumah Tok Aki (Escape Room 2 Pemain)
+authors: ["Credit: DrFans (TikTok fansganteng1326)"]
+commands:
+  escape:
+    description: Arahan KampungEscape
+    usage: /escape <join|leave|hint|admin|buildmap|undomap|start|stop|skip|swap|setlobby>
+permissions:
+  kampungescape.admin:
+    default: op
