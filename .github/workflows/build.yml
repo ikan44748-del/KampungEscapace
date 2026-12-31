@@ -1,0 +1,26 @@
+name: Build JAR
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # Cari pom.xml walaupun projek berada dalam subfolder
+      - name: Build dengan Maven
+        run: mvn -B -f "$(find . -name pom.xml | head -n 1)" clean package
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: KampungEscape
+          path: '**/target/*.jar'
+          if-no-files-found: error
